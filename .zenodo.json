@@ -1,0 +1,25 @@
+{
+  "upload_type": "software",
+  "title": "Inter-Rater Reliability Calculator",
+  "description": "<p>A browser-based calculator for inter-rater reliability with any number of raters, items, and codes. It reports Krippendorff's alpha at the nominal, ordinal, or interval level with a bootstrap confidence interval, Fleiss's kappa, Cohen's kappa for every pair of raters and against an optional reference coding, per-code alpha, and percent agreement, and it sorts items into an adjudication queue. Blank cells are handled. Nothing entered leaves the browser. The estimators were verified cell by cell against the R packages irr and irrCAC and the Python package krippendorff; the verification scripts are included. Live at https://olivercrocco.com/irr-calculator, with an offline single-file copy in dist/.</p>",
+  "creators": [
+    {
+      "name": "Crocco, Oliver S.",
+      "affiliation": "Louisiana State University",
+      "orcid": "0000-0001-8472-1224"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": [
+    "inter-rater reliability",
+    "intercoder reliability",
+    "Krippendorff's alpha",
+    "Fleiss's kappa",
+    "Cohen's kappa",
+    "content analysis",
+    "qualitative coding",
+    "mixed methods",
+    "research software"
+  ]
+}
