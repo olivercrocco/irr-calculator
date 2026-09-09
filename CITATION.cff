@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: Inter-Rater Reliability Calculator
+abstract: >-
+  A browser-based calculator for inter-rater reliability with any number of raters,
+  items, and codes. It reports Krippendorff's alpha at the nominal, ordinal, or interval
+  level with a bootstrap confidence interval, Fleiss's kappa, Cohen's kappa for every pair
+  of raters and against an optional reference coding, per-code alpha, and percent
+  agreement, and it sorts items into an adjudication queue. Blank cells are handled.
+  Nothing entered leaves the browser. The estimators were verified cell by cell against
+  the R packages irr and irrCAC and the Python package krippendorff.
+type: software
+authors:
+  - family-names: Crocco
+    given-names: Oliver S.
+    orcid: "https://orcid.org/0000-0001-8472-1224"
+license: MIT
+repository-code: "https://github.com/olivercrocco/irr-calculator"
+url: "https://olivercrocco.com/irr-calculator"
+version: "1.0.0"
+date-released: "2026-09-09"
+keywords:
+  - inter-rater reliability
+  - intercoder reliability
+  - Krippendorff's alpha
+  - Fleiss's kappa
+  - Cohen's kappa
+  - content analysis
+  - qualitative coding
+  - mixed methods
+  - research software
