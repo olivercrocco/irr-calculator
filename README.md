@@ -56,6 +56,12 @@ Krippendorff, K. (2019). *Content analysis: An introduction to its methodology* 
 
 Zapf, A., Castell, S., Morawietz, L., & Karch, A. (2016). Measuring inter-rater reliability for nominal data: Which coefficients and confidence intervals are appropriate? *BMC Medical Research Methodology, 16*, Article 93. https://doi.org/10.1186/s12874-016-0200-9
 
+## Funding
+
+This calculator came out of the redesign of LHRD 7923, Advanced Mixed Methods Research, supported
+by a Course Integration Award from the AI Workforce Transformation Initiative of the School of
+Leadership & Human Resource Development at Louisiana State University.
+
 ## License
 
 MIT. See `LICENSE`.
